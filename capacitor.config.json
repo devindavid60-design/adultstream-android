@@ -1,0 +1,6 @@
+{
+  "appId": "com.adultstream.private",
+  "appName": "AdultStream",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
